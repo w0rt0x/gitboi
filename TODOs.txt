@@ -1,0 +1,7 @@
+- CMake auffrischen 
+  - Modern CMake
+  - Build dir etc festlegen
+  - QT einbinden
+- Cpp aus Header files generieren
+- VSCode einstellungen (JSON, Play Button Funktion etc)
+- Copilot einbauen
